@@ -25,9 +25,9 @@ Pasos para crear un repositorio en **GitHub**, usando **Git** y **Netbeans**
 ![Captura de pantalla 2024-10-17 113259](https://github.com/user-attachments/assets/934d781f-0870-418e-aec4-7738e516180d)
 
 7. Luego vamos al git bash y utilizamos los siguientes comandos: 
-*git add . 
-*git commit -a -m"" 
-*git push
+* git add . 
+* git commit -a -m"" 
+* git push
 
 
 
